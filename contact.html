@@ -3,31 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Eunoia Ventures Private Limited for Higher Educational Institution (HEI) partnerships, UGC SSC collaborations, clinical network onboarding, and strategic inquiries.">
+    <meta name="description" content="Contact Eunoia Ventures Private Limited for Higher Educational Institution partnerships, UGC Student Services Centre programs, clinical network onboarding, and inquiries related to Cognize (cognize.life).">
     <title>Partnerships & Contact | Eunoia Ventures Private Limited</title>
 
-    <!-- Google Fonts: Plus Jakarta Sans (UI/Corporate) & IBM Plex Mono (Technical/Data) -->
+    <!-- Google Fonts: Plus Jakarta Sans & IBM Plex Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS via CDN + Separate Project Configuration -->
+    <!-- Tailwind CSS CDN + External Project Config -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="./js/tailwind-config.js"></script>
 
-    <!-- Dedicated External Stylesheet -->
+    <!-- External Custom Stylesheet -->
     <link rel="stylesheet" href="./css/styles.css">
 </head>
-<body class="bg-white text-navy-800 antialiased">
+<body class="bg-white text-ink-800 antialiased">
     <!-- Top Corporate Utility Bar -->
-    <div class="bg-navy-900 text-slate-300 text-xs border-b border-slate-800">
+    <div class="bg-ink-950 text-slate-300 text-xs border-b border-slate-800/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
-            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono">
-                <span>EUNOIA VENTURES PRIVATE LIMITED</span>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px]">
+                <span class="text-slate-200 font-medium">EUNOIA VENTURES PRIVATE LIMITED</span>
                 <span class="hidden sm:inline text-slate-600">|</span>
-                <span class="hidden sm:inline">UTTAR PRADESH, INDIA</span>
+                <span class="hidden sm:inline text-slate-400">UTTAR PRADESH, INDIA</span>
                 <span class="hidden md:inline text-slate-600">|</span>
-                <span class="hidden md:inline text-teal-400">FLAGSHIP PLATFORM: COGNIZE</span>
+                <span class="hidden md:inline text-slate-300">
+                    FLAGSHIP PLATFORM: <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link cognize-link-light">Cognize</a>
+                </span>
             </div>
             <button type="button" data-open-crisis class="inline-flex items-center gap-1.5 font-semibold text-rose-300 hover:text-white transition-colors">
                 <span class="w-2 h-2 rounded-full bg-rose-500"></span>
@@ -36,40 +38,42 @@
         </div>
     </div>
 
-    <!-- Primary Corporate Navigation Header -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-hairline">
+    <!-- Primary Sticky Navigation Header -->
+    <header id="site-header" class="site-header sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
-                <!-- Brand Wordmark + Optional Company Logo Slot -->
-                <a href="./index.html" class="flex items-center gap-3 group">
-                    <!-- Place your official logo at ./images/logo.png; auto-hides gracefully if absent -->
+                <!-- Company Brand Mark -->
+                <a href="./index.html" class="brand-anchor flex items-center gap-3">
                     <img src="./images/logo.png" alt="Eunoia Ventures Private Limited Logo" class="brand-logo-img" onerror="this.style.display='none'">
                     <div class="flex flex-col">
-                        <span class="text-base sm:text-lg font-extrabold tracking-tight text-navy-900 leading-none">EUNOIA VENTURES</span>
+                        <span class="text-base sm:text-lg font-extrabold tracking-tight text-ink-900 leading-none">EUNOIA VENTURES</span>
                         <span class="font-mono text-[10px] tracking-widest uppercase text-slate-500 mt-1">Private Limited</span>
                     </div>
                 </a>
 
                 <!-- Desktop Navigation -->
-                <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
-                    <a href="./index.html" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900">Overview</a>
-                    <a href="./about.html" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900">About &amp; Governance</a>
-                    <a href="./services.html" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900">Business &amp; Cognize</a>
-                    <a href="./contact.html" class="nav-link active text-sm">Partnerships &amp; Contact</a>
+                <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+                    <a href="./index.html" class="nav-link">Overview</a>
+                    <a href="./about.html" class="nav-link">About &amp; Governance</a>
+                    <a href="./services.html" class="nav-link">Verticals &amp; Product</a>
+                    <a href="./contact.html" class="nav-link active">Partnerships &amp; Contact</a>
                 </nav>
 
                 <!-- Desktop Action Buttons -->
-                <div class="hidden md:flex items-center gap-3">
-                    <button type="button" data-open-crisis class="px-3.5 py-2 text-xs font-semibold text-crisis border border-rose-200 bg-rose-50 hover:bg-rose-100 rounded transition-colors">
-                        Crisis Support
+                <div class="hidden lg:flex items-center gap-2.5">
+                    <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="btn-teal">
+                        Cognize.life &#8599;
+                    </a>
+                    <button type="button" data-open-crisis class="px-3.5 py-2 text-xs font-semibold text-crisis border border-rose-200 bg-rose-50 hover:bg-rose-100 rounded-lg transition-colors">
+                        Crisis Help
                     </button>
-                    <a href="./contact.html" class="px-4 py-2 text-xs font-semibold text-white bg-navy-900 hover:bg-cobalt-600 rounded transition-colors">
-                        Institutional Desk
+                    <a href="./contact.html" class="btn-dark">
+                        Partner With Us
                     </a>
                 </div>
 
-                <!-- Mobile Hamburger Button -->
-                <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden p-2 rounded border border-slate-200 text-navy-900">
+                <!-- Mobile Hamburger Toggle -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden p-2 rounded-lg border border-slate-200 text-ink-900 hover:bg-slate-50">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                     </svg>
@@ -78,17 +82,20 @@
         </div>
 
         <!-- Mobile Dropdown Drawer -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-hairline px-4 pb-4">
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-hairline px-4 pb-5 shadow-soft">
             <nav aria-label="Mobile Navigation" class="flex flex-col pt-2">
                 <a href="./index.html" class="block py-2.5 text-sm font-medium text-slate-700 border-b border-slate-100">Overview</a>
                 <a href="./about.html" class="block py-2.5 text-sm font-medium text-slate-700 border-b border-slate-100">About &amp; Governance</a>
-                <a href="./services.html" class="block py-2.5 text-sm font-medium text-slate-700 border-b border-slate-100">Business &amp; Cognize</a>
-                <a href="./contact.html" class="block py-2.5 text-sm font-semibold text-cobalt-600 border-b border-slate-100">Partnerships &amp; Contact</a>
-                <div class="flex flex-col gap-2 mt-4">
-                    <a href="./contact.html" class="w-full text-center px-4 py-2.5 text-sm font-semibold text-white bg-navy-900 rounded">
-                        Institutional Partnerships Desk
+                <a href="./services.html" class="block py-2.5 text-sm font-medium text-slate-700 border-b border-slate-100">Verticals &amp; Product</a>
+                <a href="./contact.html" class="block py-2.5 text-sm font-bold text-cobalt-600 border-b border-slate-100">Partnerships &amp; Contact</a>
+                <div class="flex flex-col gap-2.5 mt-4">
+                    <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="btn-teal w-full text-center">
+                        Visit Cognize.life &#8599;
                     </a>
-                    <button type="button" data-open-crisis class="w-full text-center px-4 py-2.5 text-sm font-semibold text-crisis border border-rose-200 bg-rose-50 rounded">
+                    <a href="./contact.html" class="btn-dark w-full text-center">
+                        Partner With Us
+                    </a>
+                    <button type="button" data-open-crisis class="w-full text-center px-4 py-2.5 text-sm font-semibold text-crisis border border-rose-200 bg-rose-50 rounded-lg">
                         24/7 National Crisis Helplines
                     </button>
                 </div>
@@ -97,63 +104,63 @@
     </header>
     <main>
         <!-- Page Banner -->
-        <section class="corporate-grid-bg text-white py-16 border-b border-slate-800">
+        <section class="hero-canvas text-white py-16 sm:py-20 border-b border-slate-800">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <p class="font-mono text-xs uppercase tracking-widest text-teal-300">Institutional &amp; Stakeholder Desk</p>
-                <h1 class="text-3xl sm:text-4xl font-extrabold mt-2">Partnerships &amp; Corporate Contact</h1>
-                <p class="text-slate-300 max-w-3xl mt-4 leading-relaxed">
-                    Connect with our leadership team for university Student Services Centre (SSC) deployments, coaching institute wellness pilots, clinical advisor onboarding, or investor relations.
+                <h1 class="text-3xl sm:text-4xl font-extrabold mt-2 tracking-tight">Partnerships and Corporate Contact</h1>
+                <p class="text-slate-300 max-w-3xl mt-4 leading-relaxed text-base">
+                    Reach out to our team regarding university Student Services Centre (SSC) programs, coaching institute pilots, RCI clinical advisor onboarding for <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link cognize-link-light">Cognize</a> V2, or strategic inquiries.
                 </p>
             </div>
         </section>
 
-        <!-- Contact Form & Corporate Address Grid -->
-        <section class="py-16 bg-slatebg border-b border-hairline">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-                    <!-- Validated Institutional Inquiry Form -->
-                    <div class="lg:col-span-7 bg-white border border-hairline rounded-lg p-6 sm:p-8">
-                        <p class="font-mono text-xs font-semibold uppercase text-cobalt-600">Direct Inquiry Portal</p>
-                        <h2 class="text-2xl font-bold text-navy-900 mt-1">Submit a Partnership or Corporate Request</h2>
-                        <p class="text-sm text-slate-600 mt-1">All fields marked with <span class="text-crisis">*</span> are mandatory. Processed strictly under our DPDP Act 2023 consent policy.</p>
+        <!-- Form and Office Information Grid -->
+        <section class="py-16 bg-surface border-b border-hairline">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <!-- Institutional Inquiry Form -->
+                    <div class="lg:col-span-7 bg-white border border-hairline rounded-2xl p-6 sm:p-8 shadow-soft">
+                        <p class="font-mono text-xs font-semibold uppercase text-cobalt-600">Direct Inquiry Form</p>
+                        <h2 class="text-2xl font-bold text-ink-900 mt-1">Start a Conversation With Our Team</h2>
+                        <p class="text-sm text-slate-600 mt-1.5">Fields marked with <span class="text-crisis">*</span> are required. All submissions are handled under our DPDP Act 2023 consent policy.</p>
 
-                        <!-- Dynamic Feedback Banner -->
-                        <div id="form-feedback" role="alert" class="hidden mt-5 p-4 text-sm border rounded"></div>
+                        <!-- Validation Feedback Banner -->
+                        <div id="form-feedback" role="alert" class="hidden mt-5 p-4 text-sm border rounded-xl"></div>
 
                         <form id="institutional-inquiry-form" action="#" method="post" novalidate class="mt-6 space-y-5">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
-                                    <label for="full_name" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">
+                                    <label for="full_name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                                         Full Name <span class="text-crisis">*</span>
                                     </label>
-                                    <input type="text" id="full_name" name="full_name" required minlength="2" placeholder="e.g., Dr. Rajesh Sharma" class="corp-input w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded bg-white">
+                                    <input type="text" id="full_name" name="full_name" required minlength="2" placeholder="e.g., Dr. Rajesh Sharma">
                                 </div>
 
                                 <div>
-                                    <label for="organization" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">
-                                        Institution / Organization
+                                    <label for="organization" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                        Institution or Organization
                                     </label>
-                                    <input type="text" id="organization" name="organization" placeholder="e.g., University / Coaching Network" class="corp-input w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded bg-white">
+                                    <input type="text" id="organization" name="organization" placeholder="e.g., University or Coaching Institute">
                                 </div>
                             </div>
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                                 <div>
-                                    <label for="work_email" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">
+                                    <label for="work_email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                                         Official Email Address <span class="text-crisis">*</span>
                                     </label>
-                                    <input type="email" id="work_email" name="work_email" required placeholder="name@institution.edu.in" class="corp-input w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded bg-white">
+                                    <input type="email" id="work_email" name="work_email" required placeholder="name@institution.edu.in">
                                 </div>
 
                                 <div>
-                                    <label for="inquiry_type" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">
-                                        Stakeholder Category <span class="text-crisis">*</span>
+                                    <label for="inquiry_type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                        Inquiry Category <span class="text-crisis">*</span>
                                     </label>
-                                    <select id="inquiry_type" name="inquiry_type" required class="corp-input w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded bg-white">
-                                        <option value="">-- Select Inquiry Scope --</option>
+                                    <select id="inquiry_type" name="inquiry_type" required>
+                                        <option value="">Select inquiry category</option>
                                         <option value="HEI / UGC SSC Partnership">HEI / University SSC Partnership</option>
                                         <option value="Coaching Institute Pilot">Coaching Institute Student Pilot</option>
-                                        <option value="Clinical / RCI Advisor Onboarding">Clinical / RCI Professional Network (V2)</option>
+                                        <option value="Clinical / RCI Advisor Onboarding">Clinical / RCI Advisor Network (V2)</option>
                                         <option value="Workshops & Faculty Training">Workshops, Seminars &amp; Faculty Refreshers</option>
                                         <option value="Investor & Strategic Relations">Investor &amp; Strategic Relations</option>
                                     </select>
@@ -161,49 +168,60 @@
                             </div>
 
                             <div>
-                                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">
-                                    Scope of Engagement / Message <span class="text-crisis">*</span>
+                                <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                    Project Scope or Message <span class="text-crisis">*</span>
                                 </label>
-                                <textarea id="message" name="message" rows="4" required minlength="15" placeholder="Briefly describe your institution size, timeline, or collaboration objectives..." class="corp-input w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded bg-white"></textarea>
+                                <textarea id="message" name="message" rows="4" required minlength="15" placeholder="Share a short note about your institution size, goals, or preferred timeline..."></textarea>
                             </div>
 
-                            <div class="flex items-start gap-3 p-3.5 bg-slate-50 border border-slate-200 rounded">
-                                <input type="checkbox" id="dpdp_consent" name="dpdp_consent" required class="mt-1 h-4 w-4 accent-cobalt-600">
-                                <label for="dpdp_consent" class="text-xs text-slate-600 leading-relaxed">
-                                    I explicitly consent to <strong>Eunoia Ventures Private Limited</strong> processing the above details solely to respond to this inquiry, in accordance with the Digital Personal Data Protection (DPDP) Act, 2023. <span class="text-crisis">*</span>
+                            <div class="flex items-start gap-3 p-4 bg-surface border border-hairline rounded-xl">
+                                <input type="checkbox" id="dpdp_consent" name="dpdp_consent" required class="mt-0.5 h-4 w-4 accent-cobalt-600 cursor-pointer">
+                                <label for="dpdp_consent" class="text-xs text-slate-600 leading-relaxed cursor-pointer">
+                                    I give explicit consent for <strong>Eunoia Ventures Private Limited</strong> to process these details solely to respond to my inquiry, in line with the Digital Personal Data Protection (DPDP) Act, 2023. <span class="text-crisis">*</span>
                                 </label>
                             </div>
 
-                            <button type="submit" class="w-full sm:w-auto px-6 py-3 text-sm font-semibold text-white bg-navy-900 hover:bg-cobalt-600 rounded transition-colors">
+                            <button type="submit" class="btn-primary w-full sm:w-auto">
                                 Submit Official Inquiry
                             </button>
                         </form>
                     </div>
 
-                    <!-- Corporate Office & Direct Channels -->
+                    <!-- Corporate Office & Direct Redirect Cards -->
                     <div class="lg:col-span-5 space-y-6">
-                        <div class="bg-white border border-hairline rounded-lg p-6">
-                            <p class="font-mono text-xs font-semibold uppercase text-tealcorp-700">Registered Corporate Office</p>
-                            <h3 class="text-lg font-bold text-navy-900 mt-1">Eunoia Ventures Private Limited</h3>
+                        <div class="bg-white border border-hairline rounded-2xl p-6 shadow-soft">
+                            <p class="font-mono text-xs font-semibold uppercase text-tealbrand-700">Registered Office</p>
+                            <h3 class="text-lg font-bold text-ink-900 mt-1">Eunoia Ventures Private Limited</h3>
                             <address class="not-italic text-sm text-slate-600 mt-3 leading-relaxed">
                                 240/31, Near Petrol Pump,<br>
                                 Sarvodaya Nagar, Banda,<br>
-                                Uttar Pradesh &ndash; 210001, India
+                                Uttar Pradesh 210001, India
                             </address>
-                            <div class="mt-5 pt-4 border-t border-slate-100 space-y-2 text-sm">
-                                <p><strong class="text-navy-900">Operating Hours:</strong> Mon&ndash;Sat, 10:00 AM &ndash; 6:30 PM IST</p>
-                                <p><strong class="text-navy-900">Flagship Platform:</strong> Cognize (Web &amp; Mobile)</p>
-                                <p><strong class="text-navy-900">Jurisdiction:</strong> Registrar of Companies, Uttar Pradesh</p>
+                            <div class="mt-5 pt-4 border-t border-slate-100 space-y-2.5 text-sm">
+                                <p><strong class="text-ink-900">Office Hours:</strong> Mon to Sat, 10:00 AM to 6:30 PM IST</p>
+                                <p><strong class="text-ink-900">Flagship Platform:</strong> <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link">Cognize</a> (Web &amp; Mobile)</p>
+                                <p><strong class="text-ink-900">Jurisdiction:</strong> Registrar of Companies, Uttar Pradesh</p>
                             </div>
                         </div>
 
-                        <div class="bg-rose-50 border border-rose-200 rounded-lg p-6">
-                            <p class="font-mono text-xs font-semibold uppercase text-crisis">Immediate Personal Support?</p>
-                            <h3 class="text-base font-bold text-navy-900 mt-1">Do Not Use the Corporate Form for Emergencies</h3>
+                        <div class="bg-tealbrand-50/70 border border-teal-200 rounded-2xl p-6">
+                            <p class="font-mono text-xs font-semibold uppercase text-tealbrand-700">Student &amp; Young Adult Platform</p>
+                            <h3 class="text-base font-bold text-ink-900 mt-1">Looking for the <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link">Cognize</a> App?</h3>
                             <p class="text-xs text-slate-700 mt-2 leading-relaxed">
-                                This portal handles institutional and business inquiries only. If you or a student requires immediate emotional or crisis intervention, access free 24/7 verified national helplines immediately.
+                                Students, exam aspirants, and young professionals looking for daily check-ins, coping toolkits, and peer spaces can head directly to our dedicated product platform.
                             </p>
-                            <button type="button" data-open-crisis class="mt-4 px-4 py-2 text-xs font-semibold text-white bg-crisis hover:bg-rose-800 rounded transition-colors">
+                            <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="btn-teal mt-4">
+                                Go to cognize.life &#8599;
+                            </a>
+                        </div>
+
+                        <div class="bg-rose-50/80 border border-rose-200 rounded-2xl p-6">
+                            <p class="font-mono text-xs font-semibold uppercase text-crisis">Need Immediate Human Help?</p>
+                            <h3 class="text-base font-bold text-ink-900 mt-1">Do Not Use This Form for Emergencies</h3>
+                            <p class="text-xs text-slate-700 mt-2 leading-relaxed">
+                                This page is meant for corporate and institutional requests only. If you or someone you know needs immediate emotional or crisis support, please contact a free 24/7 verified national helpline right now.
+                            </p>
+                            <button type="button" data-open-crisis class="mt-4 px-4 py-2 text-xs font-semibold text-white bg-crisis hover:bg-rose-800 rounded-lg transition-colors">
                                 Open 24/7 Crisis Helplines
                             </button>
                         </div>
@@ -212,58 +230,74 @@
             </div>
         </section>
 
-        <!-- Interactive FAQ Accordion -->
+        <!-- Smooth FAQ Accordion -->
         <section class="py-16 bg-white">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <p class="font-mono text-xs font-semibold uppercase tracking-widest text-cobalt-600">Institutional Clarifications</p>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-2">Frequently Asked Questions</h2>
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+                <p class="font-mono text-xs font-semibold uppercase tracking-widest text-cobalt-600">Common Questions</p>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-ink-900 mt-2">Frequently Asked Questions</h2>
 
                 <div class="mt-8 divide-y divide-slate-200 border-t border-b border-slate-200">
-                    <div class="faq-item py-4">
+                    <div class="faq-item py-5">
                         <button type="button" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
-                            <span class="text-sm sm:text-base font-bold text-navy-900">What is the legal relationship between Eunoia Ventures Private Limited and Cognize?</span>
+                            <span class="text-sm sm:text-base font-bold text-ink-900">How are Eunoia Ventures Private Limited and Cognize connected?</span>
                             <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
-                        <div class="faq-answer mt-3 text-sm text-slate-600 leading-relaxed">
-                            <strong>Eunoia Ventures Private Limited</strong> is the incorporated parent legal entity under the Companies Act, 2013. <strong>Cognize</strong> is the flagship consumer and institutional digital mental wellness platform owned, engineered, and operated by Eunoia Ventures Private Limited alongside our advisory, workshop, and publishing verticals.
+                        <div class="faq-body">
+                            <div class="faq-body-inner">
+                                <p class="pt-3 text-sm text-slate-600 leading-relaxed">
+                                    <strong>Eunoia Ventures Private Limited</strong> is the incorporated parent company registered under the Companies Act, 2013. <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link">Cognize</a> is our flagship consumer and institutional mental wellness platform, operated alongside our advisory, training workshop, and educational content verticals.
+                                </p>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="faq-item py-4">
+                    <div class="faq-item py-5">
                         <button type="button" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
-                            <span class="text-sm sm:text-base font-bold text-navy-900">How does Eunoia Ventures support UGC &amp; NEP-2020 compliance for universities?</span>
+                            <span class="text-sm sm:text-base font-bold text-ink-900">How do you help universities align with UGC and NEP-2020 well-being guidelines?</span>
                             <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
-                        <div class="faq-answer mt-3 text-sm text-slate-600 leading-relaxed">
-                            We provide digital infrastructure and workshops aligned with the UGC Guidelines for Students&rsquo; Psychological and Emotional Well-Being&mdash;supporting single-window Student Services Centres (SSCs), confidential activity documentation for NAAC/NIRF assessments, and non-punitive student resilience programming.
+                        <div class="faq-body">
+                            <div class="faq-body-inner">
+                                <p class="pt-3 text-sm text-slate-600 leading-relaxed">
+                                    We provide digital workflows, student workshops, and faculty mentoring sessions designed around the UGC Guidelines for Students' Health and Emotional Well-Being. Institutions can run single-window Student Services Centres while keeping confidential, NAAC and NIRF friendly activity logs.
+                                </p>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="faq-item py-4">
+                    <div class="faq-item py-5">
                         <button type="button" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
-                            <span class="text-sm sm:text-base font-bold text-navy-900">Why does Cognize V1 focus exclusively on ages 18&ndash;25 before expanding to schools?</span>
+                            <span class="text-sm sm:text-base font-bold text-ink-900">Why does Cognize V1 serve ages 18 to 25 before opening to school students?</span>
                             <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
-                        <div class="faq-answer mt-3 text-sm text-slate-600 leading-relaxed">
-                            Serving legal adults (18+) first allows rapid, compliant launch under India&rsquo;s DPDP Act 2023 without rushing minor safeguarding or parental-consent systems. Our architecture includes a pre-built age-adaptive layer so Classes 6&ndash;12 (ages 11&ndash;17) can be enabled deliberately in V2 with full guardian verification.
+                        <div class="faq-body">
+                            <div class="faq-body-inner">
+                                <p class="pt-3 text-sm text-slate-600 leading-relaxed">
+                                    Launching <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link">Cognize</a> V1 for legal adults (18 to 25) allows us to build quickly and safely under India's DPDP Act 2023 without rushing minor safeguarding systems. The architecture already includes an age-adaptive layer so Classes 6 to 12 can be added thoughtfully in V2 with full verifiable parental consent.
+                                </p>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="faq-item py-4">
+                    <div class="faq-item py-5">
                         <button type="button" aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4">
-                            <span class="text-sm sm:text-base font-bold text-navy-900">Does Cognize use AI to replace human therapists?</span>
+                            <span class="text-sm sm:text-base font-bold text-ink-900">Does Cognize use AI to replace human therapists?</span>
                             <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
-                        <div class="faq-answer mt-3 text-sm text-slate-600 leading-relaxed">
-                            No. Our AI acts strictly as a navigator and plain-language reflector&mdash;routing users to coping tools, peer communities, or human help. It never simulates therapy or improvises on crisis disclosures, and V2 introduces booking with verified RCI/MCI clinical professionals.
+                        <div class="faq-body">
+                            <div class="faq-body-inner">
+                                <p class="pt-3 text-sm text-slate-600 leading-relaxed">
+                                    No. Inside <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link">Cognize</a>, AI acts strictly as a navigator and plain-language reflector that points users to helpful coping tools, peer communities, or human help. It never pretends to be a therapist or improvises during a crisis, and V2 introduces direct booking with RCI and MCI verified clinicians.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -271,35 +305,36 @@
         </section>
     </main>
     <!-- Corporate Footer -->
-    <footer class="bg-navy-900 text-slate-300 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <footer class="bg-ink-950 text-slate-300 border-t border-slate-800/90">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
                 <div>
                     <div class="flex items-center gap-2.5">
                         <img src="./images/logo.png" alt="Eunoia Ventures Logo" class="h-7 w-auto" onerror="this.style.display='none'">
-                        <span class="text-base font-bold text-white tracking-tight">EUNOIA VENTURES</span>
+                        <span class="text-base font-extrabold text-white tracking-tight">EUNOIA VENTURES</span>
                     </div>
                     <p class="font-mono text-[11px] uppercase tracking-wider text-slate-400 mt-1">Private Limited</p>
                     <p class="text-sm text-slate-400 mt-4 leading-relaxed">
-                        Technology-driven mental wellness, behavioral analytics, and institutional Student Services Centre (SSC) infrastructure for India's higher education and young adult ecosystem.
+                        Building practical mental wellness technology, peer support communities through <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link cognize-link-light">Cognize</a>, and institutional Student Services Centre programs across India.
                     </p>
                 </div>
 
                 <div>
-                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Corporate Navigation</h3>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Company Pages</h3>
                     <ul class="space-y-2.5 text-sm">
                         <li><a href="./index.html" class="hover:text-white transition-colors">Executive Overview</a></li>
-                        <li><a href="./about.html" class="hover:text-white transition-colors">Corporate Governance &amp; e-MOA</a></li>
-                        <li><a href="./services.html" class="hover:text-white transition-colors">Business Verticals &amp; Cognize</a></li>
-                        <li><a href="./contact.html" class="hover:text-white transition-colors">Institutional Inquiries</a></li>
+                        <li><a href="./about.html" class="hover:text-white transition-colors">About &amp; Corporate Governance</a></li>
+                        <li><a href="./services.html" class="hover:text-white transition-colors">Business Verticals &amp; Product</a></li>
+                        <li><a href="./contact.html" class="hover:text-white transition-colors">Partnerships &amp; Contact</a></li>
+                        <li><a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link cognize-link-light">Visit Cognize Platform</a></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Compliance &amp; Frameworks</h3>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Regulatory Alignment</h3>
                     <ul class="space-y-2.5 text-sm text-slate-400">
-                        <li>Companies Act, 2013 (Table A / F)</li>
-                        <li>UGC HEI Well-Being Guidelines</li>
+                        <li>Companies Act, 2013 (Table A &amp; Table F)</li>
+                        <li>UGC Student Well-Being Guidelines</li>
                         <li>National Education Policy (NEP-2020)</li>
                         <li>DPDP Act, 2023 Data Governance</li>
                     </ul>
@@ -310,32 +345,39 @@
                     <address class="not-italic text-sm text-slate-400 leading-relaxed">
                         240/31, Near Petrol Pump,<br>
                         Sarvodaya Nagar, Banda,<br>
-                        Uttar Pradesh &ndash; 210001, India
+                        Uttar Pradesh 210001, India
                     </address>
                     <div class="mt-4">
                         <button type="button" data-open-crisis class="text-xs font-semibold text-rose-300 hover:text-white underline underline-offset-4">
-                            Access 24/7 National Crisis Helplines &rarr;
+                            Open 24/7 National Crisis Helplines &rarr;
                         </button>
                     </div>
                 </div>
             </div>
 
-            <div class="mt-12 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
-                <p>&copy; 2026 Eunoia Ventures Private Limited. All rights reserved. Flagship Consumer &amp; Institutional Product: Cognize.</p>
-                <p class="font-mono">Non-Diagnostic Digital Support &bull; Not a Substitute for Emergency Medical Care</p>
+            <div class="mt-12 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Eunoia Ventures Private Limited. All rights reserved. Flagship platform: <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link cognize-link-light">Cognize</a>.</p>
+                <p class="font-mono">Preventive Digital Support | Not a Substitute for Emergency Medical Care</p>
             </div>
         </div>
     </footer>
 
-    <!-- Persistent 24/7 Indian Crisis Support Modal (No Login Required) -->
+    <!-- Floating Back-to-Top Button -->
+    <button id="back-to-top" type="button" aria-label="Scroll back to top" class="back-to-top">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+
+    <!-- Persistent 24/7 Indian Crisis Support Modal (Zero Login Required) -->
     <div id="crisis-modal" role="dialog" aria-modal="true" aria-labelledby="crisis-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop">
-        <div class="bg-white w-full max-w-2xl rounded-lg shadow-2xl border border-slate-200 overflow-hidden">
+        <div class="modal-card bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
             <div class="bg-rose-700 text-white px-6 py-4 flex items-center justify-between">
                 <div>
-                    <p class="font-mono text-[11px] uppercase tracking-wider text-rose-100">Zero-Login Public Safety Layer</p>
+                    <p class="font-mono text-[11px] uppercase tracking-wider text-rose-100">Always Available | No Login Required</p>
                     <h2 id="crisis-modal-title" class="text-lg font-bold mt-0.5">24/7 National Mental Health &amp; Crisis Helplines (India)</h2>
                 </div>
-                <button type="button" data-close-crisis aria-label="Close crisis support modal" class="p-1.5 rounded hover:bg-rose-800 text-white">
+                <button type="button" data-close-crisis aria-label="Close crisis support modal" class="p-1.5 rounded-lg hover:bg-rose-800 text-white transition-colors">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                     </svg>
@@ -344,50 +386,50 @@
 
             <div class="p-6 max-h-[75vh] overflow-y-auto">
                 <p class="text-sm text-slate-700 leading-relaxed">
-                    In alignment with Eunoia Ventures&rsquo; deterministic safety protocol and UGC/MoE guidelines, crisis resources are permanently accessible without login. If you or someone around you is in immediate danger, please call <strong>112</strong> (National Emergency Number) or contact a verified helpline below.
+                    Both Eunoia Ventures and <a href="https://cognize.life" target="_blank" rel="noopener noreferrer" class="cognize-link">Cognize</a> keep verified human crisis helplines one click away without requiring an account. If you or someone near you is in immediate danger, please call <strong>112</strong> (National Emergency Number) or reach out to any verified helpline below.
                 </p>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
-                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
-                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">GOVT. OF INDIA &bull; 24/7</p>
-                        <h3 class="font-bold text-navy-900 mt-1">Tele-MANAS</h3>
+                    <div class="p-4 border border-slate-200 rounded-xl bg-slate-50">
+                        <p class="font-mono text-xs text-tealbrand-700 font-semibold">GOVT. OF INDIA | 24/7</p>
+                        <h3 class="font-bold text-ink-900 mt-1">Tele-MANAS</h3>
                         <p class="text-xs text-slate-600 mt-1">National Tele Mental Health Programme</p>
                         <a href="tel:14416" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 14416 / 1-800-891-4416</a>
                     </div>
 
-                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
-                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">MINISTRY OF EDUCATION</p>
-                        <h3 class="font-bold text-navy-900 mt-1">Manodarpan Helpline</h3>
-                        <p class="text-xs text-slate-600 mt-1">Psychosocial support for students &amp; faculty</p>
+                    <div class="p-4 border border-slate-200 rounded-xl bg-slate-50">
+                        <p class="font-mono text-xs text-tealbrand-700 font-semibold">MINISTRY OF EDUCATION</p>
+                        <h3 class="font-bold text-ink-900 mt-1">Manodarpan Helpline</h3>
+                        <p class="text-xs text-slate-600 mt-1">Psychosocial support for students and faculty</p>
                         <a href="tel:8448440632" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 844-844-0632</a>
                     </div>
 
-                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
-                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">MINISTRY OF SOCIAL JUSTICE</p>
-                        <h3 class="font-bold text-navy-900 mt-1">KIRAN Mental Health</h3>
+                    <div class="p-4 border border-slate-200 rounded-xl bg-slate-50">
+                        <p class="font-mono text-xs text-tealbrand-700 font-semibold">MINISTRY OF SOCIAL JUSTICE</p>
+                        <h3 class="font-bold text-ink-900 mt-1">KIRAN Mental Health</h3>
                         <p class="text-xs text-slate-600 mt-1">24/7 Multilingual Rehabilitation Helpline</p>
                         <a href="tel:18005990019" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 1800-599-0019</a>
                     </div>
 
-                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
-                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">TISS PSYCHOSOCIAL</p>
-                        <h3 class="font-bold text-navy-900 mt-1">iCall Helpline</h3>
-                        <p class="text-xs text-slate-600 mt-1">Mon&ndash;Sat, 10 AM &ndash; 8 PM (Trained Counsellors)</p>
+                    <div class="p-4 border border-slate-200 rounded-xl bg-slate-50">
+                        <p class="font-mono text-xs text-tealbrand-700 font-semibold">TISS PSYCHOSOCIAL</p>
+                        <h3 class="font-bold text-ink-900 mt-1">iCall Helpline</h3>
+                        <p class="text-xs text-slate-600 mt-1">Mon to Sat, 10 AM to 8 PM (Trained Counsellors)</p>
                         <a href="tel:9152987821" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 9152987821</a>
                     </div>
                 </div>
 
-                <div class="mt-4 p-4 border border-slate-200 rounded bg-white flex flex-wrap items-center justify-between gap-2">
+                <div class="mt-4 p-4 border border-slate-200 rounded-xl bg-white flex flex-wrap items-center justify-between gap-2">
                     <div>
-                        <h3 class="text-sm font-bold text-navy-900">Vandrevala Foundation (24/7 Crisis Intervention)</h3>
-                        <p class="text-xs text-slate-600">Call or WhatsApp for immediate emotional support across India.</p>
+                        <h3 class="text-sm font-bold text-ink-900">Vandrevala Foundation (24/7 Support)</h3>
+                        <p class="text-xs text-slate-600">Call or WhatsApp for immediate confidential support across India.</p>
                     </div>
                     <a href="tel:+919999666555" class="font-mono text-sm font-bold text-cobalt-600 hover:underline">+91 9999 666 555</a>
                 </div>
             </div>
 
             <div class="bg-slate-50 px-6 py-3.5 border-t border-slate-200 flex justify-end">
-                <button type="button" data-close-crisis class="px-4 py-2 text-xs font-semibold text-white bg-navy-900 hover:bg-slate-800 rounded">
+                <button type="button" data-close-crisis class="btn-dark">
                     Close Window
                 </button>
             </div>
