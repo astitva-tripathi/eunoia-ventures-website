@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official corporate website of Eunoia Ventures Private Limited, parent company of Cognize — building scalable digital mental wellness platforms, behavioral analytics, and UGC/NEP-2020 institutional Student Services Centre infrastructure in India.">
+    <title>Eunoia Ventures Private Limited | Digital Mental Wellness & Institutional Infrastructure</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans (UI/Corporate) & IBM Plex Mono (Technical/Data) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS via CDN + Separate Project Configuration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./js/tailwind-config.js"></script>
+
+    <!-- Dedicated External Stylesheet -->
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-white text-navy-800 antialiased">
+    <!-- Top Corporate Utility Bar -->
+    <div class="bg-navy-900 text-slate-300 text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono">
+                <span>EUNOIA VENTURES PRIVATE LIMITED</span>
+                <span class="hidden sm:inline text-slate-600">|</span>
+                <span class="hidden sm:inline">UTTAR PRADESH, INDIA</span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="hidden md:inline text-teal-400">FLAGSHIP PLATFORM: COGNIZE</span>
+            </div>
+            <button type="button" data-open-crisis class="inline-flex items-center gap-1.5 font-semibold text-rose-300 hover:text-white transition-colors">
+                <span class="w-2 h-2 rounded-full bg-rose-500"></span>
+                24/7 National Crisis Helplines
+            </button>
+        </div>
+    </div>
+
+    <!-- Primary Corporate Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Brand Wordmark + Optional Company Logo Slot -->
+                <a href="./index.html" class="flex items-center gap-3 group">
+                    <!-- Place your official logo at ./images/logo.png; auto-hides gracefully if absent -->
+                    <img src="./images/logo.png" alt="Eunoia Ventures Private Limited Logo" class="brand-logo-img" onerror="this.style.display='none'">
+                    <div class="flex flex-col">
+                        <span class="text-base sm:text-lg font-extrabold tracking-tight text-navy-900 leading-none">EUNOIA VENTURES</span>
+                        <span class="font-mono text-[10px] tracking-widest uppercase text-slate-500 mt-1">Private Limited</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+                    <a href="./index.html" class="nav-link active text-sm">Overview</a>
+                    <a href="./about.html" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900">About &amp; Governance</a>
+                    <a href="./services.html" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900">Business &amp; Cognize</a>
+                    <a href="./contact.html" class="nav-link text-sm font-medium text-slate-600 hover:text-navy-900">Partnerships &amp; Contact</a>
+                </nav>
+
+                <!-- Desktop Action Buttons -->
+                <div class="hidden md:flex items-center gap-3">
+                    <button type="button" data-open-crisis class="px-3.5 py-2 text-xs font-semibold text-crisis border border-rose-200 bg-rose-50 hover:bg-rose-100 rounded transition-colors">
+                        Crisis Support
+                    </button>
+                    <a href="./contact.html" class="px-4 py-2 text-xs font-semibold text-white bg-navy-900 hover:bg-cobalt-600 rounded transition-colors">
+                        Institutional Desk
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden p-2 rounded border border-slate-200 text-navy-900">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-hairline px-4 pb-4">
+            <nav aria-label="Mobile Navigation" class="flex flex-col pt-2">
+                <a href="./index.html" class="block py-2.5 text-sm font-semibold text-cobalt-600 border-b border-slate-100">Overview</a>
+                <a href="./about.html" class="block py-2.5 text-sm font-medium text-slate-700 border-b border-slate-100">About &amp; Governance</a>
+                <a href="./services.html" class="block py-2.5 text-sm font-medium text-slate-700 border-b border-slate-100">Business &amp; Cognize</a>
+                <a href="./contact.html" class="block py-2.5 text-sm font-medium text-slate-700 border-b border-slate-100">Partnerships &amp; Contact</a>
+                <div class="flex flex-col gap-2 mt-4">
+                    <a href="./contact.html" class="w-full text-center px-4 py-2.5 text-sm font-semibold text-white bg-navy-900 rounded">
+                        Institutional Partnerships Desk
+                    </a>
+                    <button type="button" data-open-crisis class="w-full text-center px-4 py-2.5 text-sm font-semibold text-crisis border border-rose-200 bg-rose-50 rounded">
+                        24/7 National Crisis Helplines
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <!-- Executive Hero Section -->
+        <section class="corporate-grid-bg text-white border-b border-slate-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-slate-800/80 border border-slate-700 font-mono text-xs text-teal-300">
+                            <span>INCORPORATED UNDER COMPANIES ACT, 2013</span>
+                            <span>&bull;</span>
+                            <span>INDIA</span>
+                        </div>
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mt-6">
+                            Scalable Digital Mental Wellness &amp; Institutional Well-Being Infrastructure.
+                        </h1>
+                        <p class="text-base sm:text-lg text-slate-300 mt-6 leading-relaxed max-w-2xl">
+                            <strong>Eunoia Ventures Private Limited</strong> operates at the intersection of behavioral science, responsible artificial intelligence, and higher-education compliance. Through our flagship platform <strong>Cognize</strong> and institutional advisory verticals, we build preventive, accessible, and DPDP-compliant mental wellness ecosystems for India&rsquo;s young adults, campuses, and enterprises.
+                        </p>
+                        <div class="flex flex-wrap gap-4 mt-8">
+                            <a href="./services.html" class="px-6 py-3 text-sm font-semibold bg-cobalt-600 hover:bg-cobalt-500 text-white rounded transition-colors">
+                                Explore Business Verticals &amp; Cognize
+                            </a>
+                            <a href="./about.html" class="px-6 py-3 text-sm font-semibold border border-slate-600 hover:border-slate-400 text-slate-100 rounded transition-colors">
+                                Corporate Governance &amp; e-MOA
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Executive Snapshot Panel -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-navy-800/90 border border-slate-700 rounded-lg p-6 sm:p-8 shadow-xl">
+                            <p class="font-mono text-xs uppercase tracking-widest text-slate-400">Corporate Operating Profile</p>
+                            <h2 class="text-lg font-bold text-white mt-1">Strategic Mandate Summary</h2>
+
+                            <dl class="mt-6 divide-y divide-slate-700/80 text-sm">
+                                <div class="py-3 flex justify-between gap-4">
+                                    <dt class="text-slate-400">Legal Entity</dt>
+                                    <dd class="font-semibold text-white text-right">Eunoia Ventures Pvt. Ltd.</dd>
+                                </div>
+                                <div class="py-3 flex justify-between gap-4">
+                                    <dt class="text-slate-400">Flagship Platform</dt>
+                                    <dd class="font-semibold text-teal-300 text-right">Cognize (Web + App IA)</dd>
+                                </div>
+                                <div class="py-3 flex justify-between gap-4">
+                                    <dt class="text-slate-400">Primary V1 Cohort</dt>
+                                    <dd class="font-semibold text-white text-right">Young Adults (Ages 18&ndash;25)</dd>
+                                </div>
+                                <div class="py-3 flex justify-between gap-4">
+                                    <dt class="text-slate-400">Statutory Objects</dt>
+                                    <dd class="font-semibold text-white text-right">5 e-MOA Clause 3(a) Pillars</dd>
+                                </div>
+                                <div class="py-3 flex justify-between gap-4">
+                                    <dt class="text-slate-400">Compliance Alignment</dt>
+                                    <dd class="font-semibold text-white text-right">UGC / NEP-2020 &amp; DPDP 2023</dd>
+                                </div>
+                                <div class="py-3 flex justify-between gap-4">
+                                    <dt class="text-slate-400">Registered Jurisdiction</dt>
+                                    <dd class="font-semibold text-white text-right">Uttar Pradesh, India</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Operational Metrics Strip -->
+        <section class="bg-slatebg border-b border-hairline">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-5 bg-white border border-hairline rounded">
+                        <p class="font-mono text-2xl font-bold text-navy-900">5 Verticals</p>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Chartered e-MOA Scope</p>
+                        <p class="text-xs text-slate-600 mt-2">Digital platforms, AI analytics, advisory, workshops, and publishing.</p>
+                    </div>
+                    <div class="p-5 bg-white border border-hairline rounded">
+                        <p class="font-mono text-2xl font-bold text-cobalt-600">18&ndash;25 yrs</p>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">De-Risked V1 Entry</p>
+                        <p class="text-xs text-slate-600 mt-2">Adult-only launch avoiding premature minor-consent complexity under DPDP.</p>
+                    </div>
+                    <div class="p-5 bg-white border border-hairline rounded">
+                        <p class="font-mono text-2xl font-bold text-tealcorp-700">3 Horizons</p>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Multi-Year Expansion</p>
+                        <p class="text-xs text-slate-600 mt-2">B2C community loop &rarr; V2 RCI clinical booking &rarr; B2B2C HEI SSCs.</p>
+                    </div>
+                    <div class="p-5 bg-white border border-hairline rounded">
+                        <p class="font-mono text-2xl font-bold text-navy-900">100% Zero-AI</p>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Crisis Hard-Routing</p>
+                        <p class="text-xs text-slate-600 mt-2">Risk signals bypass AI immediately to human &amp; national helplines.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Multi-Horizon Long-Run Operating Model (Interactive Switcher) -->
+        <section id="operating-model" class="py-20 bg-white border-b border-hairline">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-cobalt-600">Long-Run Operating Architecture</p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-2">
+                        How Eunoia Ventures Operates Across Three Strategic Horizons
+                    </h2>
+                    <p class="text-slate-600 mt-3 leading-relaxed">
+                        Rather than launching a fragmented therapy marketplace with high customer acquisition costs, Eunoia Ventures sequences product delivery, regulatory compliance, and monetization across three disciplined growth horizons.
+                    </p>
+                </div>
+
+                <!-- Interactive Horizon Tabs -->
+                <div role="tablist" aria-label="Operating Horizons" class="flex flex-wrap gap-3 mt-8">
+                    <button type="button" role="tab" aria-selected="true" data-horizon="h1" class="horizon-tab is-active px-5 py-2.5 text-sm font-semibold border border-slate-300 rounded">
+                        Horizon I: Foundation &amp; Cognize V1 (18&ndash;25)
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" data-horizon="h2" class="horizon-tab px-5 py-2.5 text-sm font-semibold border border-slate-300 text-slate-700 bg-white rounded">
+                        Horizon II: Clinical Marketplace &amp; K-12 V2
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" data-horizon="h3" class="horizon-tab px-5 py-2.5 text-sm font-semibold border border-slate-300 text-slate-700 bg-white rounded">
+                        Horizon III: Institutional SSC &amp; Enterprise Scale
+                    </button>
+                </div>
+
+                <!-- Horizon Panels -->
+                <div class="mt-6">
+                    <!-- Horizon I -->
+                    <article data-horizon-panel="h1" class="horizon-panel p-6 sm:p-8 bg-slatebg border border-hairline rounded-lg">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                            <div class="lg:col-span-7">
+                                <span class="font-mono text-xs font-semibold text-tealcorp-700 uppercase">Phase 1&ndash;6 Build &bull; Community &amp; Retention Engine</span>
+                                <h3 class="text-xl font-bold text-navy-900 mt-2">Community-First Digital Wellness for Legal Adults</h3>
+                                <p class="text-slate-600 mt-3 leading-relaxed">
+                                    Launches <strong>Cognize</strong> across responsive web and mobile app architectures targeting college students, competitive exam aspirants (JEE, NEET, UPSC, CAT, GATE), and early-career professionals. Leads with belonging (<em>Together</em>), daily 30-second mood reflections (<em>Today</em>), and evidence-based coping toolkits (<em>Tools</em>).
+                                </p>
+                                <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc pl-5">
+                                    <li><strong>Regulatory De-Risking:</strong> Age-gate (18+) placed before DPDP consent collection so V1 ships cleanly without minor-guardian verification overhead.</li>
+                                    <li><strong>Responsible AI Role:</strong> Navigator and plain-language assessment summarizer (PHQ-9/GAD-7), explicitly prohibiting therapy simulation.</li>
+                                    <li><strong>Pilot Validation:</strong> Structured beta rollout with 50&ndash;100 aspirants to measure retention, safety moderation, and relief outcomes.</li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-5 bg-white p-5 border border-hairline rounded">
+                                <p class="font-mono text-xs font-semibold uppercase text-slate-500">Horizon I Key Operational Keywords</p>
+                                <div class="flex flex-wrap gap-2 mt-3">
+                                    <span class="text-xs px-2.5 py-1 bg-cobalt-50 text-cobalt-700 font-medium rounded">Community-First Moat</span>
+                                    <span class="text-xs px-2.5 py-1 bg-cobalt-50 text-cobalt-700 font-medium rounded">DPDP Act 2023 Ready</span>
+                                    <span class="text-xs px-2.5 py-1 bg-cobalt-50 text-cobalt-700 font-medium rounded">Pseudonymous Moderation</span>
+                                    <span class="text-xs px-2.5 py-1 bg-cobalt-50 text-cobalt-700 font-medium rounded">AI Navigator</span>
+                                    <span class="text-xs px-2.5 py-1 bg-cobalt-50 text-cobalt-700 font-medium rounded">WCAG 2.1 AA</span>
+                                    <span class="text-xs px-2.5 py-1 bg-cobalt-50 text-cobalt-700 font-medium rounded">Zero-Login Crisis Layer</span>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-slate-200 text-xs text-slate-600">
+                                    <strong>Primary Revenue &amp; Value Lever:</strong> Low-CAC organic community acquisition, institutional workshops, and cohort pilot contracts.
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Horizon II -->
+                    <article data-horizon-panel="h2" class="horizon-panel hidden p-6 sm:p-8 bg-slatebg border border-hairline rounded-lg">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                            <div class="lg:col-span-7">
+                                <span class="font-mono text-xs font-semibold text-cobalt-600 uppercase">V2 Architecture Extension &bull; Regulated Monetization</span>
+                                <h3 class="text-xl font-bold text-navy-900 mt-2">Verified Clinical Directory &amp; Safeguarded K-12 Expansion</h3>
+                                <p class="text-slate-600 mt-3 leading-relaxed">
+                                    Activates pre-architected expansion slots inside Cognize&rsquo;s <em>Support</em> module without requiring a codebase rewrite. Introduces credentialed human care and deliberate youth safeguarding once community liquidity and supply networks are established.
+                                </p>
+                                <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc pl-5">
+                                    <li><strong>Verified Therapist Marketplace:</strong> Onboarding of RCI- and MCI-credentialed psychologists and psychiatrists with integrated Razorpay billing (UPI, cards, netbanking).</li>
+                                    <li><strong>Structured Mentor Network:</strong> Scheduled academic/career mentorship sessions extending beyond V1 light AMAs.</li>
+                                    <li><strong>Age-Adaptive K-12 Layer (Classes 6&ndash;12):</strong> Switches on verifiable parental consent, school safeguarding protocols, and age-filtered peer moderation.</li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-5 bg-white p-5 border border-hairline rounded">
+                                <p class="font-mono text-xs font-semibold uppercase text-slate-500">Horizon II Key Operational Keywords</p>
+                                <div class="flex flex-wrap gap-2 mt-3">
+                                    <span class="text-xs px-2.5 py-1 bg-tealcorp-50 text-tealcorp-700 font-medium rounded">RCI / MCI Verification</span>
+                                    <span class="text-xs px-2.5 py-1 bg-tealcorp-50 text-tealcorp-700 font-medium rounded">Razorpay Payments</span>
+                                    <span class="text-xs px-2.5 py-1 bg-tealcorp-50 text-tealcorp-700 font-medium rounded">Parental Consent Flows</span>
+                                    <span class="text-xs px-2.5 py-1 bg-tealcorp-50 text-tealcorp-700 font-medium rounded">Mentor Marketplace</span>
+                                    <span class="text-xs px-2.5 py-1 bg-tealcorp-50 text-tealcorp-700 font-medium rounded">Clinical Escalation</span>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-slate-200 text-xs text-slate-600">
+                                    <strong>Primary Revenue &amp; Value Lever:</strong> Transactional booking take-rates, tiered wellness subscriptions, and school safeguarding licenses.
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Horizon III -->
+                    <article data-horizon-panel="h3" class="horizon-panel hidden p-6 sm:p-8 bg-slatebg border border-hairline rounded-lg">
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                            <div class="lg:col-span-7">
+                                <span class="font-mono text-xs font-semibold text-navy-900 uppercase">B2B2C Institutional &amp; Policy Alignment</span>
+                                <h3 class="text-xl font-bold text-navy-900 mt-2">Turnkey HEI Student Services Centres &amp; Enterprise Licensing</h3>
+                                <p class="text-slate-600 mt-3 leading-relaxed">
+                                    Scales Eunoia Ventures into a full-stack institutional partner for universities, coaching networks, and corporates—enabling Higher Educational Institutions (HEIs) to fulfill mandatory UGC Student Health &amp; Well-Being guidelines and NEP-2020 provisions.
+                                </p>
+                                <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc pl-5">
+                                    <li><strong>Single-Window SSC Digitization:</strong> Online, telephonic, and hybrid counselling workflows coordinated with campus Equal Opportunity Centres and Gender Equity Cells.</li>
+                                    <li><strong>Accreditation Audit Readiness:</strong> Anonymized, confidentiality-preserving activity logs formatted for NAAC and NIRF institutional evaluations.</li>
+                                    <li><strong>Content &amp; IP Licensing:</strong> Credit-aligned mental health curriculum modules, faculty mentoring refreshers, and proprietary assessment analytics.</li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-5 bg-white p-5 border border-hairline rounded">
+                                <p class="font-mono text-xs font-semibold uppercase text-slate-500">Horizon III Key Operational Keywords</p>
+                                <div class="flex flex-wrap gap-2 mt-3">
+                                    <span class="text-xs px-2.5 py-1 bg-slate-100 text-navy-900 font-medium rounded">UGC SSC Compliance</span>
+                                    <span class="text-xs px-2.5 py-1 bg-slate-100 text-navy-900 font-medium rounded">NAAC / NIRF Reporting</span>
+                                    <span class="text-xs px-2.5 py-1 bg-slate-100 text-navy-900 font-medium rounded">Institutional SaaS</span>
+                                    <span class="text-xs px-2.5 py-1 bg-slate-100 text-navy-900 font-medium rounded">Hospital MoU Liaisons</span>
+                                    <span class="text-xs px-2.5 py-1 bg-slate-100 text-navy-900 font-medium rounded">Curriculum IP</span>
+                                </div>
+                                <div class="mt-6 pt-4 border-t border-slate-200 text-xs text-slate-600">
+                                    <strong>Primary Revenue &amp; Value Lever:</strong> Multi-year per-seat institutional SaaS contracts, campus workshop retainers, and enterprise analytics licensing.
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Structured Operational Matrix Table -->
+                <div class="mt-10 bg-white border border-hairline rounded-lg overflow-hidden">
+                    <div class="px-6 py-4 bg-slatebg border-b border-hairline flex flex-wrap items-center justify-between gap-2">
+                        <h3 class="text-sm font-bold text-navy-900 uppercase tracking-wider">Long-Run Operating Matrix</h3>
+                        <span class="font-mono text-xs text-slate-500">Cross-Horizon Governance &amp; Commercial Trajectory</span>
+                    </div>
+                    <div class="table-scroll">
+                        <table class="corp-table">
+                            <thead>
+                                <tr>
+                                    <th>Operating Dimension</th>
+                                    <th>Horizon I (V1 Launch)</th>
+                                    <th>Horizon II (V2 Clinical &amp; Youth)</th>
+                                    <th>Horizon III (Institutional Scale)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="font-semibold text-navy-900">Target Segments</td>
+                                    <td>Ages 18&ndash;25 (Colleges, JEE/NEET/UPSC/CAT, Early Career)</td>
+                                    <td>Adults + Classes 6&ndash;12 (Ages 11&ndash;17 with guardian consent)</td>
+                                    <td>Universities (HEIs), Coaching Chains, Corporate Teams</td>
+                                </tr>
+                                <tr>
+                                    <td class="font-semibold text-navy-900">Core Offering</td>
+                                    <td>Peer spaces, daily check-ins, coping tools, PHQ-9/GAD-7</td>
+                                    <td>RCI/MCI verified therapist booking &amp; mentor scheduling</td>
+                                    <td>Turnkey UGC SSC software, faculty training &amp; NAAC logs</td>
+                                </tr>
+                                <tr>
+                                    <td class="font-semibold text-navy-900">Compliance Anchor</td>
+                                    <td>DPDP Act 2023 Adult Consent &amp; Data Export/Delete</td>
+                                    <td>Verifiable Minor Consent &amp; Clinical Credential Audits</td>
+                                    <td>UGC HEI Guidelines, NEP-2020 &amp; Hospital MoU Escalation</td>
+                                </tr>
+                                <tr>
+                                    <td class="font-semibold text-navy-900">Commercial Model</td>
+                                    <td>Freemium B2C + Institutional Workshops &amp; Pilots</td>
+                                    <td>Razorpay Booking Commission + Subscriptions</td>
+                                    <td>Annual B2B2C Institutional SaaS &amp; Content Licensing</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategic Pillars Preview -->
+        <section class="py-20 bg-slatebg border-b border-hairline">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-wrap items-end justify-between gap-4">
+                    <div class="max-w-2xl">
+                        <p class="font-mono text-xs font-semibold uppercase tracking-widest text-tealcorp-700">Statutory Scope</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-2">Anchored in Chartered Corporate Objects</h2>
+                    </div>
+                    <a href="./services.html" class="text-sm font-semibold text-cobalt-600 hover:text-cobalt-700">
+                        View all 5 e-MOA Verticals &rarr;
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+                    <article class="corp-card p-6 rounded-lg">
+                        <span class="font-mono text-xs text-cobalt-600 font-semibold">01 / FLAGSHIP PLATFORM</span>
+                        <h3 class="text-lg font-bold text-navy-900 mt-2">Cognize Digital Ecosystem</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Unified web and mobile architecture engineered around five structured modules (<em>Today, Tools, Together, Support, You</em>) backed by responsible AI navigation.
+                        </p>
+                    </article>
+                    <article class="corp-card p-6 rounded-lg">
+                        <span class="font-mono text-xs text-tealcorp-700 font-semibold">02 / HEI COMPLIANCE</span>
+                        <h3 class="text-lg font-bold text-navy-900 mt-2">UGC &amp; NEP-2020 Readiness</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Operationalizes Student Services Centres (SSCs), preventive behavioral workshops, and NAAC/NIRF-ready well-being documentation for Indian institutions.
+                        </p>
+                    </article>
+                    <article class="corp-card p-6 rounded-lg">
+                        <span class="font-mono text-xs text-navy-900 font-semibold">03 / DATA FIDUCIARY</span>
+                        <h3 class="text-lg font-bold text-navy-900 mt-2">Privacy-by-Design Governance</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Built from day one for India&rsquo;s DPDP Act 2023 with explicit consent gates, user-controlled data export/deletion, and strict human-only crisis escalation.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Institutional Call to Action -->
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-navy-900 text-white rounded-lg p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+                    <div class="max-w-2xl">
+                        <p class="font-mono text-xs uppercase tracking-widest text-teal-300">Institutional &amp; Strategic Engagement</p>
+                        <h2 class="text-2xl sm:text-3xl font-bold mt-2">Partner with Eunoia Ventures Private Limited</h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-3">
+                            We collaborate with Higher Educational Institutions, coaching networks, RCI-certified clinical advisors, and early-stage venture partners scaling preventive mental wellness across India.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 shrink-0">
+                        <a href="./contact.html" class="px-6 py-3 text-sm font-semibold bg-cobalt-600 hover:bg-cobalt-500 text-white rounded transition-colors">
+                            Submit Institutional Inquiry
+                        </a>
+                        <a href="./about.html" class="px-6 py-3 text-sm font-semibold border border-slate-600 hover:border-slate-400 text-white rounded transition-colors">
+                            View Statutory Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Corporate Footer -->
+    <footer class="bg-navy-900 text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-2.5">
+                        <img src="./images/logo.png" alt="Eunoia Ventures Logo" class="h-7 w-auto" onerror="this.style.display='none'">
+                        <span class="text-base font-bold text-white tracking-tight">EUNOIA VENTURES</span>
+                    </div>
+                    <p class="font-mono text-[11px] uppercase tracking-wider text-slate-400 mt-1">Private Limited</p>
+                    <p class="text-sm text-slate-400 mt-4 leading-relaxed">
+                        Technology-driven mental wellness, behavioral analytics, and institutional Student Services Centre (SSC) infrastructure for India's higher education and young adult ecosystem.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Corporate Navigation</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="./index.html" class="hover:text-white transition-colors">Executive Overview</a></li>
+                        <li><a href="./about.html" class="hover:text-white transition-colors">Corporate Governance &amp; e-MOA</a></li>
+                        <li><a href="./services.html" class="hover:text-white transition-colors">Business Verticals &amp; Cognize</a></li>
+                        <li><a href="./contact.html" class="hover:text-white transition-colors">Institutional Inquiries</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Compliance &amp; Frameworks</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li>Companies Act, 2013 (Table A / F)</li>
+                        <li>UGC HEI Well-Being Guidelines</li>
+                        <li>National Education Policy (NEP-2020)</li>
+                        <li>DPDP Act, 2023 Data Governance</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-semibold uppercase tracking-wider text-white mb-4">Registered Office</h3>
+                    <address class="not-italic text-sm text-slate-400 leading-relaxed">
+                        240/31, Near Petrol Pump,<br>
+                        Sarvodaya Nagar, Banda,<br>
+                        Uttar Pradesh &ndash; 210001, India
+                    </address>
+                    <div class="mt-4">
+                        <button type="button" data-open-crisis class="text-xs font-semibold text-rose-300 hover:text-white underline underline-offset-4">
+                            Access 24/7 National Crisis Helplines &rarr;
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Eunoia Ventures Private Limited. All rights reserved. Flagship Consumer &amp; Institutional Product: Cognize.</p>
+                <p class="font-mono">Non-Diagnostic Digital Support &bull; Not a Substitute for Emergency Medical Care</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Persistent 24/7 Indian Crisis Support Modal (No Login Required) -->
+    <div id="crisis-modal" role="dialog" aria-modal="true" aria-labelledby="crisis-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop">
+        <div class="bg-white w-full max-w-2xl rounded-lg shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-rose-700 text-white px-6 py-4 flex items-center justify-between">
+                <div>
+                    <p class="font-mono text-[11px] uppercase tracking-wider text-rose-100">Zero-Login Public Safety Layer</p>
+                    <h2 id="crisis-modal-title" class="text-lg font-bold mt-0.5">24/7 National Mental Health &amp; Crisis Helplines (India)</h2>
+                </div>
+                <button type="button" data-close-crisis aria-label="Close crisis support modal" class="p-1.5 rounded hover:bg-rose-800 text-white">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="p-6 max-h-[75vh] overflow-y-auto">
+                <p class="text-sm text-slate-700 leading-relaxed">
+                    In alignment with Eunoia Ventures&rsquo; deterministic safety protocol and UGC/MoE guidelines, crisis resources are permanently accessible without login. If you or someone around you is in immediate danger, please call <strong>112</strong> (National Emergency Number) or contact a verified helpline below.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
+                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">GOVT. OF INDIA &bull; 24/7</p>
+                        <h3 class="font-bold text-navy-900 mt-1">Tele-MANAS</h3>
+                        <p class="text-xs text-slate-600 mt-1">National Tele Mental Health Programme</p>
+                        <a href="tel:14416" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 14416 / 1-800-891-4416</a>
+                    </div>
+
+                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
+                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">MINISTRY OF EDUCATION</p>
+                        <h3 class="font-bold text-navy-900 mt-1">Manodarpan Helpline</h3>
+                        <p class="text-xs text-slate-600 mt-1">Psychosocial support for students &amp; faculty</p>
+                        <a href="tel:8448440632" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 844-844-0632</a>
+                    </div>
+
+                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
+                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">MINISTRY OF SOCIAL JUSTICE</p>
+                        <h3 class="font-bold text-navy-900 mt-1">KIRAN Mental Health</h3>
+                        <p class="text-xs text-slate-600 mt-1">24/7 Multilingual Rehabilitation Helpline</p>
+                        <a href="tel:18005990019" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 1800-599-0019</a>
+                    </div>
+
+                    <div class="p-4 border border-slate-200 rounded bg-slate-50">
+                        <p class="font-mono text-xs text-tealcorp-700 font-semibold">TISS PSYCHOSOCIAL</p>
+                        <h3 class="font-bold text-navy-900 mt-1">iCall Helpline</h3>
+                        <p class="text-xs text-slate-600 mt-1">Mon&ndash;Sat, 10 AM &ndash; 8 PM (Trained Counsellors)</p>
+                        <a href="tel:9152987821" class="inline-block mt-3 font-mono text-sm font-bold text-cobalt-600 hover:underline">Call 9152987821</a>
+                    </div>
+                </div>
+
+                <div class="mt-4 p-4 border border-slate-200 rounded bg-white flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-sm font-bold text-navy-900">Vandrevala Foundation (24/7 Crisis Intervention)</h3>
+                        <p class="text-xs text-slate-600">Call or WhatsApp for immediate emotional support across India.</p>
+                    </div>
+                    <a href="tel:+919999666555" class="font-mono text-sm font-bold text-cobalt-600 hover:underline">+91 9999 666 555</a>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 px-6 py-3.5 border-t border-slate-200 flex justify-end">
+                <button type="button" data-close-crisis class="px-4 py-2 text-xs font-semibold text-white bg-navy-900 hover:bg-slate-800 rounded">
+                    Close Window
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- External Vanilla JavaScript -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
